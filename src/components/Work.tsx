@@ -5,32 +5,46 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
+    title: "CloudTask API",
+    category: "Cloud Engineering — Serverless AWS",
+    tools: "AWS Lambda, API Gateway, DynamoDB, Terraform, GitHub Actions, Python",
+    image: "/images/placeholder.webp",
+    link: "https://github.com/ali-zameer-dev/cloudtask-api",
+  },
+  {
+    title: "SecureCloud Pipeline",
+    category: "DevSecOps — Automated Security Scanning",
+    tools: "Bandit, Safety, Checkov, Trivy, GitHub Actions, Docker, Terraform",
+    image: "/images/placeholder.webp",
+    link: "https://github.com/ali-zameer-dev/securecloud-pipeline",
+  },
+  {
+    title: "KubeTask",
+    category: "DevOps — Kubernetes Deployment",
+    tools: "Kubernetes, Docker, Flask, Docker Hub, Health Checks, Auto-Scaling",
+    image: "/images/placeholder.webp",
+    link: "https://github.com/ali-zameer-dev/kubetask",
+  },
+  {
     title: "Phishing Detection System",
     category: "Final Year Project — Cybersecurity ML Tool",
     tools: "FastAPI, XGBoost, Streamlit, VirusTotal API, WHOIS, SSL Checker",
     image: "/images/placeholder.webp",
-    link: "https://alza4872-crypto.github.io",
-  },
-  {
-    title: "YouTube Transcript Agent",
-    category: "Automation Pipeline",
-    tools: "n8n, Python, YouTube API, Excel Output",
-    image: "/images/placeholder.webp",
-    link: "https://alza4872-crypto.github.io",
+    link: "https://github.com/ali-zameer-dev",
   },
   {
     title: "Vulnerability Assessment",
     category: "Cybersecurity — Nessus Report",
     tools: "Nessus, Windows, CVE Analysis, Remediation Report",
     image: "/images/placeholder.webp",
-    link: "https://alza4872-crypto.github.io",
+    link: "https://github.com/ali-zameer-dev",
   },
   {
     title: "Crowd Violence Detection",
     category: "AI / Computer Vision",
     tools: "ConvLSTM, Python, OpenCV, Real-time Alerts",
     image: "/images/placeholder.webp",
-    link: "https://alza4872-crypto.github.io",
+    link: "https://github.com/ali-zameer-dev",
   },
 ];
 
@@ -66,9 +80,7 @@ const Work = () => {
         <h2>
           My <span>Work</span>
         </h2>
-
         <div className="carousel-wrapper">
-          {/* Navigation Arrows */}
           <button
             className="carousel-arrow carousel-arrow-left"
             onClick={goToPrev}
@@ -85,8 +97,6 @@ const Work = () => {
           >
             <MdArrowForward />
           </button>
-
-          {/* Slides */}
           <div className="carousel-track-container">
             <div
               className="carousel-track"
@@ -124,14 +134,11 @@ const Work = () => {
               ))}
             </div>
           </div>
-
-          {/* Dot Indicators */}
           <div className="carousel-dots">
             {projects.map((_, index) => (
               <button
                 key={index}
-                className={`carousel-dot ${index === currentIndex ? "carousel-dot-active" : ""
-                  }`}
+                className={`carousel-dot ${index === currentIndex ? "carousel-dot-active" : ""}`}
                 onClick={() => goToSlide(index)}
                 aria-label={`Go to project ${index + 1}`}
                 data-cursor="disable"
